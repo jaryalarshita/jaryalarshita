@@ -12,3 +12,4 @@ My recent work centers on building developer-centric tools, engineering full-sta
 **Contact**
 * Email: jaryalarshita06@gmail.com
 * LinkedIn: https://linkedin.com/in/arshita-jaryal/
+* Portfolio: https://jaryalarshita.github.io/portfolio/
